@@ -1,6 +1,8 @@
 # Personal Theatre Recommender
 
-A runnable Python research prototype that checks performance feasibility before ranking options using individual and party preferences. Designed for applications similar to Disney Theatrical, it **does not connect to Disney data, live ticket inventory, or real audience logs**. All example productions, prices, performances, and choice records are fictional.
+> **Public version.** The original work used confidential data, which is not included here. This repository runs on fictional data only.
+
+A runnable Python research prototype that checks performance feasibility before ranking options using individual and party preferences. Designed for applications similar to Disney Theatrical, this public version **does not connect to Disney data, live ticket inventory, or real audience logs**. All example productions, prices, performances, and choice records are fictional.
 
 Requires Python >=3.11. The core package and tests have no third-party runtime dependencies. This project is independent of the brand project.
 
